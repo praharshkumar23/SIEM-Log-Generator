@@ -268,3 +268,36 @@ MIT License — free to use, share, and modify.
 <p align="center">
   <b>Built for my Multi-SIEM SOC Lab 🛡️ | Splunk + Wazuh + ELK + Sentinel</b>
 </p>
+
+
+## Beginner-Friendly Terms & Usage
+
+| Term | Plain-English meaning |
+|---|---|
+| **SIEM** | A platform that collects and searches logs so security teams can detect and investigate suspicious activity. |
+| **Log** | A record of something that happened on a system, application, or network. |
+| **Event** | One recorded activity inside a log, such as a login, process start, or network connection. |
+| **Synthetic log** | A generated example log used for testing and practice. It is not evidence of a real attack. |
+| **Timestamp** | The recorded time of an event. Timezone consistency matters when correlating logs. |
+| **Severity** | A label describing the potential seriousness of an event, such as low, medium, high, or critical. |
+| **JSON** | A structured text format that stores information as key-value pairs. |
+| **Syslog** | A common message format and protocol used to send system and network device logs. |
+| **Windows Event ID** | A numeric identifier that describes a particular type of Windows event. Its meaning depends on the event provider and log. |
+| **Sysmon** | A Windows tool that records detailed system activity for monitoring and investigation. |
+| **IOC** | A possible indicator of compromise, such as a suspicious domain, IP, or file hash. |
+| **Detection validation** | Testing whether a detection rule identifies the expected sample and avoids flagging known benign examples. |
+
+### Safe testing workflow
+
+Generate sample events, inspect their fields, send them to a test index, and verify that the receiving SIEM parses them correctly. Then test a detection query against both suspicious and benign samples. Use synthetic records only for training and do not present generated events as real incidents.
+
+
+---
+
+## Maintainer & Learning Notes
+
+Maintained by **Praharsh Kumar** as part of an entry-level cybersecurity and technical learning portfolio. This README is written to help beginners understand the purpose of the project and the terms used in it.
+
+When reusing any dataset, screenshot, sample log, code, or other third-party material, keep the original author's credit and follow the source project's license. Existing source references in this README are retained.
+
+[GitHub](https://github.com/praharshkumar23) · [LinkedIn](https://www.linkedin.com/in/praharshkumar23)
